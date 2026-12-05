@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ownground.kr/sitemap.xml
+Sitemap: https://www.ownground.kr/sitemap.xml
