@@ -2,7 +2,7 @@
 
 OWNGROUND 공식 홈페이지의 독립 보관·배포용 저장소입니다.
 
-- 운영 도메인: <https://ownground.kr>
+- 운영 도메인: <https://www.ownground.kr>
 - 공개 정적 파일: `dist/`
 - 지원 언어: 한국어, English, 日本語, Español, Tiếng Việt, Bahasa Indonesia, ไทย
 
