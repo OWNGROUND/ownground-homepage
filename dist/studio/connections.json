@@ -1,13 +1,13 @@
 {
   "envelopeVersion": 1,
   "payloadEncoding": "base64url",
-  "payloadSha256": "6fb55a9f08c27bbbff53c1e1039f5e41581010e4dd28081d172c4ac2415e3c2f",
-  "payload": "eyJzY2hlbWFWZXJzaW9uIjoxLCJyZWdpc3RyeVZlcnNpb24iOjgsImlzc3VlZEF0IjoiMjAyNi0xMi0wNVQxMDozOTozNC4xOTlaIiwiZXhwaXJlc0F0IjoiMjAyNy0wMS0wNFQxMDozOTozNC4xOTlaIiwiY29ubmVjdGlvbnMiOlt7ImlkIjoib3duZ3JvdW5kLXZhbGlkYXRpb24iLCJkaXNwbGF5TmFtZSI6Ik9XTkdST1VORCBWYWxpZGF0aW9uIiwib3JpZ2luIjoiaHR0cHM6Ly92YWxpZGF0aW9uLW93bmdyb3VuZC51cC5yYWlsd2F5LmFwcC8iLCJvcmdhbml6YXRpb25Db2RlIjoiT1dOR1JPVU5EIiwiZW52aXJvbm1lbnQiOiJ2YWxpZGF0aW9uIiwiaW5zdGFuY2VJZCI6ImI5OGViZTI2LTM1OWYtNDM5My1iMDA5LTQ3NGYzYThhOThiMSIsImVuYWJsZWQiOnRydWV9XX0",
+  "payloadSha256": "1bcefd8b6af283b7db01a7c34f83c0bb802aa4400b4437180910e2f5562add61",
+  "payload": "eyJzY2hlbWFWZXJzaW9uIjoxLCJyZWdpc3RyeVZlcnNpb24iOjksImlzc3VlZEF0IjoiMjAyNi0xMi0yMlQwODo1MDo0Mi4wMTNaIiwiZXhwaXJlc0F0IjoiMjAyNy0wMS0yMVQwODo1MDo0Mi4wMTNaIiwiY29ubmVjdGlvbnMiOlt7ImlkIjoib3duZ3JvdW5kLXZhbGlkYXRpb24iLCJkaXNwbGF5TmFtZSI6Ik9XTkdST1VORCBWYWxpZGF0aW9uIiwib3JpZ2luIjoiaHR0cHM6Ly92YWxpZGF0aW9uLW93bmdyb3VuZC51cC5yYWlsd2F5LmFwcC8iLCJvcmdhbml6YXRpb25Db2RlIjoiT1dOR1JPVU5EIiwiZW52aXJvbm1lbnQiOiJ2YWxpZGF0aW9uIiwiaW5zdGFuY2VJZCI6ImI5OGViZTI2LTM1OWYtNDM5My1iMDA5LTQ3NGYzYThhOThiMSIsImVuYWJsZWQiOnRydWV9XX0",
   "signatures": [
     {
       "keyId": "og-studio-registry-gcp-v1",
       "algorithm": "Ed25519",
-      "signature": "YkPfaE9qS0wptwrn9x-iYobKuodMYtvD-preVWAIVx3Tmr7BrtvRcdGtLFR0e4ZYsr38PhGQ-_Xx7GuQdEZyCQ"
+      "signature": "WV3bQtX8_hUgCmT9L9AVDrc3-q3DUzwle6H3FaitChMcgqUjO-dvDsVMKmvEGgC6kS1SFmd9aZJPmO03v8ghAA"
     }
   ]
 }
